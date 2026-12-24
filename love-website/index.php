@@ -1,0 +1,8 @@
+<?php
+session_start();
+if (!empty($_SESSION['login'])) {
+    header('Location: home.php');
+} else {
+    header('Location: login.php');
+}
+exit;
